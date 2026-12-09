@@ -30,7 +30,7 @@ def home():
 @app.route('/new_post', methods=['GET', 'POST'])
 @login_required
 def new_post():
-    form = PostForm(request.form)
+    form = PostForm()
     if form.validate_on_submit():
         post = Post()
         post.save_changes(form, request.files['image_path'], current_user.id, new=True)
@@ -47,7 +47,7 @@ def new_post():
 @login_required
 def post(id):
     post = Post.query.get(int(id))
-    form = PostForm(formdata=request.form, obj=post)
+    form = PostForm(obj=post)
     if form.validate_on_submit():
         post.save_changes(form, request.files['image_path'], current_user.id)
         return redirect(url_for('home'))
