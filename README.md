@@ -50,7 +50,7 @@ This folder contains sample screenshots that students are required to submit in 
 ## Dependencies
 
 1. A free Azure account
-2. A GitHub account
+2. A GitHub account (optional: without one, deploy from a ZIP file, as the classroom page "Azure Settings of a Sample Project" shows)
 3. Python 3.12 (3.11, 3.13 and 3.14 also work)
 4. Visual Studio 2019 Community Edition (Free)
 5. The latest Azure CLI (helpful; not required - all actions can be done in the portal)
