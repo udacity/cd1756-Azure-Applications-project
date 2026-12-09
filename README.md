@@ -26,7 +26,7 @@ You are expected to do the following to complete this project:
 	- Title: "Hello World!"
 	- Author: "Jane Doe"
 	- Body: "My name is Jane Doe and this is my first article!"
-	- Upload an image of your choice. Must be either a .png or .jpg.
+	- Upload an image of your choice. Must be a .png, .jpg or .jpeg file.
    After saving, click back on the article you created and provide a screenshot proving that it was created successfully. Please also make sure the URL is present in the screenshot.
 8. Log into the Azure Portal, go to your Resource Group, and provide a screenshot including all of the resources that were created to complete this project. (see sample screenshot in "example_images" folder)
 9. Take a screenshot of the Redirect URIs entered for your registered app, related to the MS Login button.
